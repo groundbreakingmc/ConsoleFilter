@@ -1,0 +1,9 @@
+{
+  "id": "ConsoleFilter",
+  "name": "ConsoleFilter",
+  "version": "1.0",
+  "description": "Removes unwanted console messages and keeps your logs clean.",
+  "main": "com.github.groundbreakingmc.consolefilter.platform.ConsoleFilterVelocity",
+  "authors": ["GroundbreakingMC"],
+  "website": "https://github.com/groundbreakingmc/ConsoleFilte"
+}

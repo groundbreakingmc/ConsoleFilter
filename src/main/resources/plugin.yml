@@ -1,0 +1,10 @@
+name: ConsoleFilter
+version: "1.0"
+description: Removes unwanted console messages and keeps your logs clean.
+
+main: com.github.groundbreakingmc.consolefilter.platform.ConsoleFilterBukkit
+api-version: '1.16'
+
+load: STARTUP
+
+author: GroundbreakingMC
